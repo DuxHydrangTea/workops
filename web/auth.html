@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>OAuth2 Callback</title></head>
+<body>
+  <script>
+    // Gửi callback URL về cho Flutter web app
+    window.opener.postMessage(window.location.href, window.location.origin);
+    window.close();
+  </script>
+</body>
+</html>
